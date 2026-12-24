@@ -19,6 +19,9 @@
     };
 
     behaviors {
+        &lt {
+            quick-tap-ms = <150>;
+        };
         hml: homewrow_mods_left {
             compatible = "zmk,behavior-hold-tap";
             label = "HOMEWROW_MODS_LEFT";
