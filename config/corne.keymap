@@ -18,11 +18,11 @@
         };
     };
 
-    &lt {
-        quick-tap-ms = <150>;
-    };
-
     behaviors {
+        lt: layer_tap {
+          tapping-term-ms = <300>;
+        };
+
         hml: homewrow_mods_left {
             compatible = "zmk,behavior-hold-tap";
             label = "HOMEWROW_MODS_LEFT";
