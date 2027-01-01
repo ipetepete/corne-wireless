@@ -19,14 +19,13 @@
     };
 
     behaviors {
-        lt: layer_tap {
-          tapping-term-ms = <300>;
-        };
+        lt: layer_tap { tapping-term-ms = <300>; };
 
         hml: homewrow_mods_left {
             compatible = "zmk,behavior-hold-tap";
             label = "HOMEWROW_MODS_LEFT";
             bindings = <&kp>, <&kp>;
+
             flavor = "tap-preferred";
             #binding-cells = <2>;
             tapping-term-ms = <150>;
@@ -37,6 +36,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "HOME_ROW_MODS_RIGHT";
             bindings = <&kp>, <&kp>;
+
             flavor = "tap-preferred";
             #binding-cells = <2>;
             tapping-term-ms = <150>;
@@ -55,10 +55,10 @@
             //                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
 
             bindings = <
-&kp GRAVE  &kp Q            &kp W            &kp E    &kp R  &kp T      &kp Y        &kp U  &kp I      &kp O             &kp P                     &kp BACKSPACE
-&kp LCTRL  &hml LEFT_WIN A  &hml LEFT_ALT S  &kp D    &kp F  &kp G      &kp H        &kp J  &kp K      &hmr RIGHT_ALT L  &hmr RIGHT_WIN SEMICOLON  &kp SQT
-&kp LSHFT  &kp Z            &kp X            &kp C    &kp V  &kp B      &kp N        &kp M  &kp COMMA  &kp DOT           &kp FSLH                  &kp RSHIFT
-                                             &kp ESC  &mo 1  &kp TAB    &lt 3 SPACE  &mo 2  &kp ENTER
+&kp GRAVE  &kp Q            &kp W            &kp E    &kp R        &kp T    &kp Y        &kp U  &kp I      &kp O             &kp P                     &kp BACKSPACE
+&kp LCTRL  &hml LEFT_WIN A  &hml LEFT_ALT S  &kp D    &kp F        &kp G    &kp H        &kp J  &kp K      &hmr RIGHT_ALT L  &hmr RIGHT_WIN SEMICOLON  &kp SQT
+&kp LSHFT  &kp Z            &kp X            &kp C    &kp V        &kp B    &kp N        &kp M  &kp COMMA  &kp DOT           &kp FSLH                  &kp RSHIFT
+                                             &kp ESC  &kp LG(TAB)  &mo 1    &lt 3 SPACE  &mo 2  &kp ENTER
             >;
         };
 
